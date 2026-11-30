@@ -9,6 +9,7 @@ amass:
   frame: window       # window: relative to the pelvis and heading at the last history frame; world
 centring: joint       # joint: each joint minus its own last history position (runs 0, 1);
                       # pelvis: none, the window frame's origin is kept (needs frame window)
+velocity_loss_weight: 0.0   # weight of the velocity term in the loss (runs 0-3: 0; run 4: 1, as siMLPe)
 epochs: 30
 batch_size: 256
 lr: 0.0003
